@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --surface: #0f172a;
+  --muted: #1e293b;
+  --subtle: #94a3b8;
+  --accent: #7c3aed;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --surface: #ffffff;
+  --muted: #f1f5f9;
+  --subtle: #64748b;
+  --accent: #6d28d9;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #0f172a;
+  --muted: #1e293b;
+  --subtle: #94a3b8;
+  --accent: #7c3aed;
+}
+
+body {
+  @apply bg-slate-950 text-white antialiased;
+}
+
+[data-font="inter"] {
+  font-family: "Inter", sans-serif;
+}
+
+[data-font="manrope"] {
+  font-family: "Manrope", sans-serif;
+}
